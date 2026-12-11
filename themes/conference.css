@@ -312,3 +312,14 @@ section.two-column .columns {
 section.two-column .columns > div {
   min-width: 0;
 }
+
+/* --------------------------------------------------------------------------- *
+ * Layout: background image bottom-right
+ * (<!-- _class: bg-bottom-right -->)
+ * --------------------------------------------------------------------------- */
+
+section.bg-bottom-right {
+  background-position: right 80px bottom 40px !important;
+  background-size: 240px auto !important;
+  background-repeat: no-repeat !important;
+}
