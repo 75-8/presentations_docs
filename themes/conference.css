@@ -319,7 +319,7 @@ section.two-column .columns > div {
  * --------------------------------------------------------------------------- */
 
 section.bg-bottom-right {
-  background-position: right 80px bottom 40px !important;
-  background-size: 240px auto !important;
+  background-position: right var(--pad-x) bottom 40px !important;
+  background-size: 20% auto !important;
   background-repeat: no-repeat !important;
 }
